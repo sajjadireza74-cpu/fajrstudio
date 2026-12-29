@@ -1,0 +1,24 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 180 64" fill="none">
+  <defs>
+    <linearGradient id="fajrRed" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#ff3b47"/>
+      <stop offset="55%" stop-color="#e11d2a"/>
+      <stop offset="100%" stop-color="#990d16"/>
+    </linearGradient>
+    <linearGradient id="fajrDark" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#27272e"/>
+      <stop offset="100%" stop-color="#070709"/>
+    </linearGradient>
+  </defs>
+  <!-- Futuristic F Emblem -->
+  <g transform="translate(4, 6)">
+    <polygon points="10,4 50,4 44,16 22,16 19,25 39,25 34,36 16,36 12,48 0,48" fill="url(#fajrDark)"/>
+    <polygon points="18,4 50,4 44,16 22,16" fill="url(#fajrRed)"/>
+    <polygon points="19,25 39,25 34,36 16,36" fill="url(#fajrRed)"/>
+    <polygon points="4,48 16,12 20,12 9,48" fill="#ffffff" fill-opacity="0.18"/>
+  </g>
+  <!-- Wordmark -->
+  <text x="64" y="42" font-family="Space Grotesk, system-ui, sans-serif" font-weight="800" font-size="31" letter-spacing="2" fill="#070709">FAJR</text>
+  <circle cx="155" cy="39" r="3.5" fill="#e11d2a"/>
+  <text x="65" y="55" font-family="Space Grotesk, system-ui, sans-serif" font-weight="700" font-size="9.5" letter-spacing="3.5" fill="#e11d2a">3D STUDIO</text>
+</svg>
