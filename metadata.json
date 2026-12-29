@@ -1,0 +1,6 @@
+{
+  "name": "FAJR 3D",
+  "description": "فروشگاه آنلاین محصولات پرینت سه‌بعدی فجر، ماکت‌های کلکسیونی، فیلامنت و محاسبه‌گر چاپ فایل اختصاصی STL",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
